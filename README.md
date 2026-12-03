@@ -10,25 +10,25 @@
 # Tampilan Aplikasi
 
 ## 1. Menu Lowongan
-![Menu Lowongan](screenshots/Menu_Lowongan.jpeg)
+![Menu Lowongan](Screenshots/Menu_Lowongan.jpeg)
 
 ## 2. Detail Lowongan
-![Detail Lowongan](screenshots/Detail_Lowongan.jpeg)
+![Detail Lowongan](Screenshots/Detail_Lowongan.jpeg)
 
 ## 3. Menu Berita
-![Menu Berita](screenshots/Menu_Berita.jpeg)
+![Menu Berita](Screenshots/Menu_Berita.jpeg)
 
 ## 4. Detail Berita
-![Detail Berita](screenshots/Detail_Berita.jpeg)
+![Detail Berita](Screenshots/Detail_Berita.jpeg)
 
 ## 5. Menu Perusahaan
-![Menu Perusahaan](screenshots/Menu_Perusahaan.jpeg)
+![Menu Perusahaan](Screenshots/Menu_Perusahaan.jpeg)
 
 ## 6. Detail Perusahaan
-![Detail Perusahaan](screenshots/Detail_Perusahaan.jpeg)
+![Detail Perusahaan](Screenshots/Detail_Perusahaan.jpeg)
 
 ## 7. Filter Lokasi
-![Filter Lokasi](screenshots/Fitur1.jpeg)
+![Filter Lokasi](Screenshots/Fitur1.jpeg)
 
 ## 8.Filter Lokasi
-![Filter Lokasi](screenshots/Fitur2.jpeg)
+![Filter Lokasi](Screenshots/Fitur2.jpeg)
