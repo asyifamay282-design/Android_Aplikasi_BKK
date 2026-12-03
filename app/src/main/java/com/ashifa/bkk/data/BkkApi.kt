@@ -40,7 +40,7 @@ interface BkkApi{
     ): ListResponse<Berita>
 
 
-    @GET("new/{id}")
+    @GET("news/{id}")
     suspend fun newsDetail(@Path("id") id: Int): DetailResponse<Berita>
 }
 
